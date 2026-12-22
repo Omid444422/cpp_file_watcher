@@ -1,0 +1,21 @@
+# Build outputs
+filewatch
+*.o
+*.out
+*.exe
+
+# Runtime logs
+*.log
+*.log.*
+logs/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
